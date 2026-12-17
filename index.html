@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6b6b5">
+  <title>Un ramo para ti</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="scene">
+    <section class="intro" id="intro" aria-labelledby="intro-title">
+      <p class="eyebrow">Tengo algo para ti</p>
+      <!-- El sobre se compone de capas para poder animar la solapa y la carta por separado. -->
+      <button class="envelope" id="open-card" type="button" aria-label="Abrir la carta y descubrir el ramo">
+        <span class="envelope__shadow" aria-hidden="true"></span>
+        <span class="envelope__back" aria-hidden="true"></span>
+        <span class="letter" aria-hidden="true">
+          <span class="letter__heart">♥</span>
+          <span class="letter__text" id="intro-title">Click para<br>abrir</span>
+        </span>
+        <span class="envelope__flap" aria-hidden="true"></span>
+        <span class="envelope__front" aria-hidden="true"></span>
+      </button>
+      <p class="hint">Pulsa la carta</p>
+    </section>
+
+    <section class="bouquet" id="bouquet" aria-labelledby="message" hidden>
+      <p class="eyebrow bouquet__eyebrow">Hecho con cariño</p>
+      <!-- Cada tulipán tiene tallo, dos hojas y tres pétalos hechos con elementos CSS. -->
+      <div class="garden" role="img" aria-label="Un ramo de cinco tulipanes amarillos que se abren">
+        <div class="sparkles" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i><i>·</i><i>✧</i></div>
+        <div class="tulips">
+          <!-- Las clases --1 a --5 controlan posición, altura y retraso de cada flor. -->
+          <div class="tulip tulip--1"><div class="stem"><i class="leaf leaf--left"></i><i class="leaf leaf--right"></i></div><div class="bloom"><i></i><i></i><i></i></div></div>
+          <div class="tulip tulip--2"><div class="stem"><i class="leaf leaf--left"></i><i class="leaf leaf--right"></i></div><div class="bloom"><i></i><i></i><i></i></div></div>
+          <div class="tulip tulip--3"><div class="stem"><i class="leaf leaf--left"></i><i class="leaf leaf--right"></i></div><div class="bloom"><i></i><i></i><i></i></div></div>
+          <div class="tulip tulip--4"><div class="stem"><i class="leaf leaf--left"></i><i class="leaf leaf--right"></i></div><div class="bloom"><i></i><i></i><i></i></div></div>
+          <div class="tulip tulip--5"><div class="stem"><i class="leaf leaf--left"></i><i class="leaf leaf--right"></i></div><div class="bloom"><i></i><i></i><i></i></div></div>
+        </div>
+        <div class="wrap" aria-hidden="true"><span></span></div>
+        <div class="bow" aria-hidden="true">♡</div>
+      </div>
+      <h1 id="message">Unos tulipanes para ti</h1>
+      <p class="note">Que hoy te florezca una sonrisa 💛</p>
+      <button class="again" id="again" type="button">Volver a abrir la carta</button>
+    </section>
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+  </main>
+</body>
+</html>
+
